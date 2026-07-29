@@ -1,0 +1,7 @@
+employee_id,name,department_id,manager_id,joining_date
+101,Ravi,1,201,2023-01-10
+102,Sita,2,202,2022-06-15
+103,Ram,1,201,2021-03-20
+104,John,3,203,2020-11-05
+105,David,2,202,2024-02-12
+106,Basha,1,201,2024-01-17
